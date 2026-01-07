@@ -1,0 +1,28 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "pos_application_system",
+            "cwd": "pos_application_system-20251204T090320Z-1-001\\pos_application_system",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "pos_application_system (profile mode)",
+            "cwd": "pos_application_system-20251204T090320Z-1-001\\pos_application_system",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "pos_application_system (release mode)",
+            "cwd": "pos_application_system-20251204T090320Z-1-001\\pos_application_system",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
