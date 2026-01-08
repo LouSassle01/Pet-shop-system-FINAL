@@ -317,7 +317,7 @@ class SignupScreen extends StatefulWidget {
 }
 
 class _SignupScreenState extends State<SignupScreen> {
-  final _usernameController = TextEditingController(text: 'xXPet_ShopXx');
+  final _usernameController = TextEditingController(text: '');
   final _passwordController = TextEditingController();
   final _confirmPasswordController = TextEditingController();
   String _role = 'Admin';
